@@ -11,7 +11,6 @@ pub fn GrugId(comptime BaseType: type) type {
         // one pointer, IE. rc exists next to data
         // in memory
         const Data = extern struct {
-            cycle_count: usize = 0,
             rc: usize = 0,
             data: BaseType,
         };
